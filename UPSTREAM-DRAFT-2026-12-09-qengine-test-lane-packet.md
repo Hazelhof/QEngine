@@ -1,9 +1,13 @@
-# UPSTREAM-DRAFT-2026-12-09 — the QEngine test-lane packet (DRAFT — not filed)
+# UPSTREAM-DRAFT-2026-12-09 — the QEngine test-lane packet
 
-**Draft for internal review — not submitted upstream.** Bench note, 2026-12-09. Nothing here has been sent to a
+**STATUS 2026-12-09: Filing 1 was sent to the maintainer as bpx03/QEngine#92; Filing 2 is NOT sent and waits on his reply to #92.**
+
+**Originally a draft for internal review.** Bench note, 2026-12-09. Nothing here has been sent to a
 maintainer. upstream is the product, this is a bench; upstream's licence and headers are untouched. Measurement host:
 a 4x16 GB class box (the shape their `tests/host_budget_unit.cpp:278` already encodes). Publishing here makes the
-bodies reviewable in GitHub's renderer before filing; the decision to file stays the owner's, per body.
+bodies reviewable before filing; the decision to file stays the owner's, per body. (One filing fact: an outside
+account cannot set labels on the venue — `AddLabelsToLabelable` and the REST route both refuse — so #92 went
+unlabelled, `enhancement` intended.)
 
 Two filings, in this order: Filing 1 first; Filing 2 only after the maintainer's reply to Filing 1 (it proposes adding
 a name to the list Filing 1 part 1 asks to confirm). Bodies below are the exact bytes that would be posted, minus this
